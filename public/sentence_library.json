@@ -1,0 +1,194 @@
+[
+  { "id": 1,  "text": "How are you doing today?", "category": "日常問候" },
+  { "id": 2,  "text": "It's nice to meet you.", "category": "日常問候" },
+  { "id": 3,  "text": "Good morning! How did you sleep?", "category": "日常問候" },
+  { "id": 4,  "text": "Long time no see! How have you been?", "category": "日常問候" },
+  { "id": 5,  "text": "See you later, take care!", "category": "日常問候" },
+  { "id": 6,  "text": "Have a great day!", "category": "日常問候" },
+  { "id": 7,  "text": "What are you up to this weekend?", "category": "日常問候" },
+  { "id": 8,  "text": "It's been a while since we last talked.", "category": "日常問候" },
+
+  { "id": 9,  "text": "How much does this cost?", "category": "購物" },
+  { "id": 10, "text": "I'm going to the supermarket.", "category": "購物" },
+  { "id": 11, "text": "Do you have this in a different size?", "category": "購物" },
+  { "id": 12, "text": "Can I pay by credit card?", "category": "購物" },
+  { "id": 13, "text": "I'd like to return this item, please.", "category": "購物" },
+  { "id": 14, "text": "Where can I find the electronics section?", "category": "購物" },
+  { "id": 15, "text": "Is there a discount on this product?", "category": "購物" },
+  { "id": 16, "text": "Could you wrap this as a gift?", "category": "購物" },
+
+  { "id": 17, "text": "I'd like a table for two, please.", "category": "餐廳" },
+  { "id": 18, "text": "What do you recommend on the menu?", "category": "餐廳" },
+  { "id": 19, "text": "Could I have the bill, please?", "category": "餐廳" },
+  { "id": 20, "text": "I'm allergic to peanuts.", "category": "餐廳" },
+  { "id": 21, "text": "Can I get this without onions?", "category": "餐廳" },
+  { "id": 22, "text": "I need a cup of coffee.", "category": "餐廳" },
+  { "id": 23, "text": "What do you want for dinner?", "category": "餐廳" },
+  { "id": 24, "text": "This steak is cooked perfectly.", "category": "餐廳" },
+
+  { "id": 25, "text": "Where is the nearest restroom?", "category": "旅遊" },
+  { "id": 26, "text": "Could you take a picture for us?", "category": "旅遊" },
+  { "id": 27, "text": "How do I get to the train station?", "category": "旅遊" },
+  { "id": 28, "text": "I'd like to check in, please.", "category": "旅遊" },
+  { "id": 29, "text": "Is there free Wi-Fi here?", "category": "旅遊" },
+  { "id": 30, "text": "What time does the museum open?", "category": "旅遊" },
+  { "id": 31, "text": "Can you recommend any local attractions?", "category": "旅遊" },
+  { "id": 32, "text": "I need to book a round-trip ticket.", "category": "旅遊" },
+
+  { "id": 33, "text": "What time is it?", "category": "日常對話" },
+  { "id": 34, "text": "Could you help me with this?", "category": "日常對話" },
+  { "id": 35, "text": "I don't understand.", "category": "日常對話" },
+  { "id": 36, "text": "Can you speak a bit slower?", "category": "日常對話" },
+  { "id": 37, "text": "That sounds like a great idea.", "category": "日常對話" },
+  { "id": 38, "text": "Let's go for a walk.", "category": "日常對話" },
+  { "id": 39, "text": "I'll be right back.", "category": "日常對話" },
+  { "id": 40, "text": "I'm feeling tired today.", "category": "日常對話" },
+  { "id": 41, "text": "It's raining outside.", "category": "日常對話" },
+  { "id": 42, "text": "Do you have any questions?", "category": "日常對話" },
+
+  { "id": 43, "text": "Could you send me the report by Friday?", "category": "職場" },
+  { "id": 44, "text": "Let's schedule a meeting for next week.", "category": "職場" },
+  { "id": 45, "text": "I think we should discuss this further.", "category": "職場" },
+  { "id": 46, "text": "Can you give me an update on the project?", "category": "職場" },
+  { "id": 47, "text": "I'll follow up with an email.", "category": "職場" },
+  { "id": 48, "text": "We need to meet the deadline.", "category": "職場" },
+  { "id": 49, "text": "I'd like to propose a new approach.", "category": "職場" },
+  { "id": 50, "text": "The presentation went really well.", "category": "職場" },
+
+  { "id": 51, "text": "I have a headache and a sore throat.", "category": "健康" },
+  { "id": 52, "text": "I need to make a doctor's appointment.", "category": "健康" },
+  { "id": 53, "text": "How often should I take this medicine?", "category": "健康" },
+  { "id": 54, "text": "I've been exercising three times a week.", "category": "健康" },
+  { "id": 55, "text": "You should drink more water every day.", "category": "健康" },
+  { "id": 56, "text": "Getting enough sleep is really important.", "category": "健康" },
+
+  {
+    "id": 57,
+    "category": "日常問候",
+    "base_pattern": "I am looking forward to {action} you {time}.",
+    "slots": {
+      "action": ["meeting", "hearing from", "seeing"],
+      "time": ["tomorrow", "next week", "soon"]
+    }
+  },
+  {
+    "id": 58,
+    "category": "日常問候",
+    "base_pattern": "It was {adjective} {verb} you at the {place}.",
+    "slots": {
+      "adjective": ["great", "wonderful", "lovely"],
+      "verb": ["meeting", "seeing", "running into"],
+      "place": ["party", "conference", "restaurant"]
+    }
+  },
+  {
+    "id": 59,
+    "category": "購物",
+    "base_pattern": "I'm looking for a {adjective} {item}.",
+    "slots": {
+      "adjective": ["comfortable", "waterproof", "lightweight"],
+      "item": ["jacket", "backpack", "pair of shoes"]
+    }
+  },
+  {
+    "id": 60,
+    "category": "購物",
+    "base_pattern": "Do you have this {item} in {color}?",
+    "slots": {
+      "item": ["shirt", "dress", "sweater"],
+      "color": ["blue", "black", "dark green"]
+    }
+  },
+  {
+    "id": 61,
+    "category": "餐廳",
+    "base_pattern": "I'd like to order the {dish} with a side of {side}.",
+    "slots": {
+      "dish": ["grilled salmon", "chicken pasta", "mushroom risotto"],
+      "side": ["salad", "french fries", "steamed vegetables"]
+    }
+  },
+  {
+    "id": 62,
+    "category": "餐廳",
+    "base_pattern": "Could I have a {size} {drink}, please?",
+    "slots": {
+      "size": ["small", "medium", "large"],
+      "drink": ["iced latte", "hot chocolate", "green tea"]
+    }
+  },
+  {
+    "id": 63,
+    "category": "旅遊",
+    "base_pattern": "How do I get to the {destination} from {location}?",
+    "slots": {
+      "destination": ["airport", "city center", "hotel"],
+      "location": ["here", "the train station", "downtown"]
+    }
+  },
+  {
+    "id": 64,
+    "category": "旅遊",
+    "base_pattern": "I'd like to book a {type} room for {duration}.",
+    "slots": {
+      "type": ["single", "double", "deluxe"],
+      "duration": ["two nights", "a week", "three days"]
+    }
+  },
+  {
+    "id": 65,
+    "category": "日常對話",
+    "base_pattern": "I {frequency} go {activity} on {day}.",
+    "slots": {
+      "frequency": ["usually", "sometimes", "always"],
+      "activity": ["jogging", "swimming", "hiking"],
+      "day": ["weekends", "Saturdays", "Sunday mornings"]
+    }
+  },
+  {
+    "id": 66,
+    "category": "日常對話",
+    "base_pattern": "The weather is {adjective} today, let's {activity}.",
+    "slots": {
+      "adjective": ["beautiful", "perfect", "lovely"],
+      "activity": ["go to the park", "have a picnic", "take a walk"]
+    }
+  },
+  {
+    "id": 67,
+    "category": "職場",
+    "base_pattern": "Could you {action} the {document} by {deadline}?",
+    "slots": {
+      "action": ["review", "finish", "send me"],
+      "document": ["report", "proposal", "presentation slides"],
+      "deadline": ["end of day", "tomorrow morning", "Friday"]
+    }
+  },
+  {
+    "id": 68,
+    "category": "職場",
+    "base_pattern": "I'd like to schedule a {type} meeting for {time}.",
+    "slots": {
+      "type": ["team", "one-on-one", "project"],
+      "time": ["this afternoon", "next Monday", "tomorrow at ten"]
+    }
+  },
+  {
+    "id": 69,
+    "category": "健康",
+    "base_pattern": "I've been feeling {symptom} for {duration}.",
+    "slots": {
+      "symptom": ["dizzy", "nauseous", "exhausted"],
+      "duration": ["a few days", "about a week", "since yesterday"]
+    }
+  },
+  {
+    "id": 70,
+    "category": "健康",
+    "base_pattern": "You should {action} at least {frequency}.",
+    "slots": {
+      "action": ["exercise", "stretch", "go for a walk"],
+      "frequency": ["three times a week", "thirty minutes a day", "every morning"]
+    }
+  }
+]
